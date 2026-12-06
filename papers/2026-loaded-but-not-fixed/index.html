@@ -9,15 +9,18 @@
 <meta name="citation_doi" content="10.5281/zenodo.24716483">
 <meta name="citation_pdf_url" content="https://kazuru-chidumbwe.github.io/papers/2026-loaded-but-not-fixed/Kazuru-Loaded-but-Not-Fixed-preprint.pdf">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../style.css">
 </head>
 <body>
-<p><a href="../../index.html">Seke Kazuru: publications</a></p>
+<header>
+<p class="meta"><a href="../../index.html">Seke Kazuru: publications</a></p>
+</header>
 <h1>Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux</h1>
-<p>Seke Kazuru</p>
-<p>Preprint, 1 December 2026. Under review at ACM Transactions on Software Engineering and Methodology (TOSEM). The details of three findings under coordinated disclosure are withheld from this version.</p>
+<p class="meta">Seke Kazuru</p>
+<p class="venue">Preprint, 1 December 2026. Under review at ACM Transactions on Software Engineering and Methodology (TOSEM). The details of three findings under coordinated disclosure are withheld from this version.</p>
+<p class="links"><a href="Kazuru-Loaded-but-Not-Fixed-preprint.pdf">PDF, 1.4 MB</a> <a href="https://doi.org/10.5281/zenodo.24716483">Zenodo</a></p>
 <h2>Abstract</h2>
-<p>Linux distributions ship kernel security fixes as livepatches, which replace vulnerable functions without a reboot. A loaded livepatch reports itself enabled, but nothing checks that the running code is its fix, and to our knowledge no study has measured how often it is not. LPFid, our static checks of this property, livepatch fidelity, compare a livepatch with an independent compile of its source fix. We applied them to 681 livepatches from six distributions, 680 Oracle Ksplice updates, modules from 230 real kernel fixes, and 5,383 injected faults. Almost all shipped livepatches put their fix into effect, but four shipped security fixes do not. One is an openEuler hotpatch, since corrected by its vendor, and the details of the other three are withheld here while coordinated disclosure with their vendors is open. The openEuler hotpatch and two of the others carry the fixed code in a compiler-made clone that they never register. All three come from one kpatch-build rule, which omits the clone for every fix of this shape, 0.5% of sampled stable fixes. Each loaded and reported success, and one shipped for 19 months. LPFid flagged every fault we found, in seconds per livepatch, with no false alarm on held-out kpatch-build modules. Distributions should run such a check before signing and report a livepatch as fixed only once verified.</p>
-<p><a href="Kazuru-Loaded-but-Not-Fixed-preprint.pdf">Full text (PDF, 1.4 MB)</a></p>
-<p>Archived copy: <a href="https://doi.org/10.5281/zenodo.24716483">doi:10.5281/zenodo.24716483</a> (Zenodo, CC BY 4.0).</p>
+<p class="abstract">Linux distributions ship kernel security fixes as livepatches, which replace vulnerable functions without a reboot. A loaded livepatch reports itself enabled, but nothing checks that the running code is its fix, and to our knowledge no study has measured how often it is not. LPFid, our static checks of this property, livepatch fidelity, compare a livepatch with an independent compile of its source fix. We applied them to 681 livepatches from six distributions, 680 Oracle Ksplice updates, modules from 230 real kernel fixes, and 5,383 injected faults. Almost all shipped livepatches put their fix into effect, but four shipped security fixes do not. One is an openEuler hotpatch, since corrected by its vendor, and the details of the other three are withheld here while coordinated disclosure with their vendors is open. The openEuler hotpatch and two of the others carry the fixed code in a compiler-made clone that they never register. All three come from one kpatch-build rule, which omits the clone for every fix of this shape, 0.5% of sampled stable fixes. Each loaded and reported success, and one shipped for 19 months. LPFid flagged every fault we found, in seconds per livepatch, with no false alarm on held-out kpatch-build modules. Distributions should run such a check before signing and report a livepatch as fixed only once verified.</p>
+<footer>Archived copy: <a href="https://doi.org/10.5281/zenodo.24716483">doi:10.5281/zenodo.24716483</a> (Zenodo, CC BY 4.0).</footer>
 </body>
 </html>
